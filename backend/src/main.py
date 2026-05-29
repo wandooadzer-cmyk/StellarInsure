@@ -21,6 +21,8 @@ from .schemas import ErrorResponse
 from .database import engine
 from .rate_limiter import setup_rate_limiting
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 tags_metadata = [
